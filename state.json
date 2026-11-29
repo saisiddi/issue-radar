@@ -67,9 +67,10 @@
       1884,
       1886,
       1887,
-      1890
+      1890,
+      1891
     ],
-    "last_seen": "2026-11-28T18:01:58Z"
+    "last_seen": "2026-11-29T11:34:05Z"
   },
   "OWASP/Nettacker": {
     "alerted_issue_numbers": [
