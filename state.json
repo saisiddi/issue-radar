@@ -211,9 +211,10 @@
       4199,
       4200,
       4201,
-      4202
+      4202,
+      4204
     ],
-    "last_seen": "2026-11-29T03:28:47Z"
+    "last_seen": "2026-11-30T01:30:01Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
