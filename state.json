@@ -170,12 +170,13 @@
       1943,
       1950,
       1951,
-      1953
+      1953,
+      1960
     ],
-    "last_seen": "2026-12-01T22:56:01Z"
+    "last_seen": "2026-12-02T04:56:25Z"
   },
   "_meta": {
-    "last_digest_sent_at": "2026-12-01T06:41:51Z"
+    "last_digest_sent_at": "2026-12-03T04:09:45Z"
   },
   "intelowlproject/IntelOwl": {
     "alerted_issue_numbers": [
@@ -215,15 +216,16 @@
       4202,
       4204
     ],
-    "last_seen": "2026-12-01T23:20:44Z"
+    "last_seen": "2026-12-02T16:11:52Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
       429,
       173,
-      340
+      340,
+      447
     ],
-    "last_seen": "2026-11-25T17:02:20Z"
+    "last_seen": "2026-12-02T08:39:08Z"
   },
   "openwisp/openwisp-firmware-upgrader": {
     "alerted_issue_numbers": [
@@ -241,6 +243,6 @@
       517,
       519
     ],
-    "last_seen": "2026-12-01T06:35:39Z"
+    "last_seen": "2026-12-02T16:51:51Z"
   }
 }
