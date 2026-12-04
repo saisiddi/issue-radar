@@ -69,9 +69,10 @@
       1887,
       1890,
       1891,
-      1895
+      1895,
+      1912
     ],
-    "last_seen": "2026-12-04T01:28:52Z"
+    "last_seen": "2026-12-04T11:55:04Z"
   },
   "OWASP/Nettacker": {
     "alerted_issue_numbers": [
@@ -173,7 +174,7 @@
       1953,
       1960
     ],
-    "last_seen": "2026-12-03T11:27:10Z"
+    "last_seen": "2026-12-04T08:21:57Z"
   },
   "_meta": {
     "last_digest_sent_at": "2026-12-04T05:28:41Z"
@@ -217,7 +218,7 @@
       4204,
       4224
     ],
-    "last_seen": "2026-12-03T16:07:30Z"
+    "last_seen": "2026-12-04T11:00:42Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
