@@ -70,9 +70,10 @@
       1890,
       1891,
       1895,
-      1912
+      1912,
+      1913
     ],
-    "last_seen": "2026-12-04T19:27:55Z"
+    "last_seen": "2026-12-04T23:48:35Z"
   },
   "OWASP/Nettacker": {
     "alerted_issue_numbers": [
