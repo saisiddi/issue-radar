@@ -75,9 +75,10 @@
       1916,
       1917,
       1918,
-      1919
+      1919,
+      1920
     ],
-    "last_seen": "2026-12-07T11:10:31Z"
+    "last_seen": "2026-12-07T17:54:06Z"
   },
   "OWASP/Nettacker": {
     "alerted_issue_numbers": [
@@ -178,12 +179,15 @@
       1951,
       1953,
       1960,
-      1975
+      1975,
+      1976,
+      1977,
+      1978
     ],
-    "last_seen": "2026-12-07T07:22:57Z"
+    "last_seen": "2026-12-07T18:07:37Z"
   },
   "_meta": {
-    "last_digest_sent_at": "2026-12-06T20:04:39Z"
+    "last_digest_sent_at": "2026-12-08T00:41:59Z"
   },
   "intelowlproject/IntelOwl": {
     "alerted_issue_numbers": [
@@ -226,9 +230,10 @@
       4228,
       4229,
       4230,
-      4231
+      4231,
+      3451
     ],
-    "last_seen": "2026-12-06T17:43:46Z"
+    "last_seen": "2026-12-07T22:38:57Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
