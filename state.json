@@ -184,9 +184,11 @@
       1976,
       1977,
       1978,
-      1981
+      1981,
+      1982,
+      1984
     ],
-    "last_seen": "2026-12-08T21:01:20Z"
+    "last_seen": "2026-12-09T17:37:55Z"
   },
   "_meta": {
     "last_digest_sent_at": "2026-12-09T07:50:35Z"
@@ -236,7 +238,7 @@
       3451,
       4242
     ],
-    "last_seen": "2026-12-08T18:09:41Z"
+    "last_seen": "2026-12-09T15:46:38Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
