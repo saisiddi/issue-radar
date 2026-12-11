@@ -189,12 +189,15 @@
       1981,
       1982,
       1984,
-      1986
+      1986,
+      1987,
+      1988,
+      1989
     ],
-    "last_seen": "2026-12-11T00:44:16Z"
+    "last_seen": "2026-12-11T11:33:19Z"
   },
   "_meta": {
-    "last_digest_sent_at": "2026-12-10T11:28:19Z"
+    "last_digest_sent_at": "2026-12-11T21:46:56Z"
   },
   "intelowlproject/IntelOwl": {
     "alerted_issue_numbers": [
@@ -270,6 +273,6 @@
       517,
       519
     ],
-    "last_seen": "2026-12-02T16:51:51Z"
+    "last_seen": "2026-12-11T08:55:15Z"
   }
 }
