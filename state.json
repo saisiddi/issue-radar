@@ -80,9 +80,10 @@
       1923,
       1927,
       1928,
-      1932
+      1932,
+      1933
     ],
-    "last_seen": "2026-12-12T07:09:06Z"
+    "last_seen": "2026-12-12T12:23:20Z"
   },
   "OWASP/Nettacker": {
     "alerted_issue_numbers": [
@@ -196,10 +197,10 @@
       1989,
       1992
     ],
-    "last_seen": "2026-12-12T08:12:07Z"
+    "last_seen": "2026-12-12T17:29:28Z"
   },
   "_meta": {
-    "last_digest_sent_at": "2026-12-11T21:46:56Z"
+    "last_digest_sent_at": "2026-12-13T04:04:36Z"
   },
   "intelowlproject/IntelOwl": {
     "alerted_issue_numbers": [
