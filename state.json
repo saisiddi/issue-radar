@@ -81,9 +81,10 @@
       1927,
       1928,
       1932,
-      1933
+      1933,
+      1935
     ],
-    "last_seen": "2026-12-12T12:23:20Z"
+    "last_seen": "2026-12-13T10:46:19Z"
   },
   "OWASP/Nettacker": {
     "alerted_issue_numbers": [
@@ -195,9 +196,10 @@
       1987,
       1988,
       1989,
-      1992
+      1992,
+      1993
     ],
-    "last_seen": "2026-12-12T17:29:28Z"
+    "last_seen": "2026-12-13T06:44:59Z"
   },
   "_meta": {
     "last_digest_sent_at": "2026-12-13T04:04:36Z"
@@ -248,9 +250,10 @@
       4242,
       3841,
       4243,
-      4244
+      4244,
+      4245
     ],
-    "last_seen": "2026-12-12T06:36:45Z"
+    "last_seen": "2026-12-13T14:40:47Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
