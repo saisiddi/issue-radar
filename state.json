@@ -220,7 +220,7 @@
     "last_seen": "2026-12-16T20:29:17Z"
   },
   "_meta": {
-    "last_digest_sent_at": "2026-12-16T02:32:52Z"
+    "last_digest_sent_at": "2026-12-17T02:41:39Z"
   },
   "intelowlproject/IntelOwl": {
     "alerted_issue_numbers": [
@@ -280,9 +280,10 @@
       429,
       173,
       340,
-      447
+      447,
+      131
     ],
-    "last_seen": "2026-12-16T10:58:16Z"
+    "last_seen": "2026-12-17T01:09:20Z"
   },
   "openwisp/openwisp-firmware-upgrader": {
     "alerted_issue_numbers": [
