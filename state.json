@@ -91,9 +91,10 @@
       1942,
       1947,
       1948,
-      1955
+      1955,
+      1956
     ],
-    "last_seen": "2026-12-17T17:09:39Z"
+    "last_seen": "2026-12-18T08:47:42Z"
   },
   "OWASP/Nettacker": {
     "alerted_issue_numbers": [
@@ -276,7 +277,7 @@
       4258,
       4259
     ],
-    "last_seen": "2026-12-17T15:41:11Z"
+    "last_seen": "2026-12-18T06:11:04Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
