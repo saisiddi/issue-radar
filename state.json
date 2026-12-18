@@ -217,12 +217,13 @@
       2007,
       2008,
       2011,
-      1491
+      1491,
+      2017
     ],
-    "last_seen": "2026-12-17T19:56:17Z"
+    "last_seen": "2026-12-18T00:11:43Z"
   },
   "_meta": {
-    "last_digest_sent_at": "2026-12-17T02:41:39Z"
+    "last_digest_sent_at": "2026-12-18T04:37:36Z"
   },
   "intelowlproject/IntelOwl": {
     "alerted_issue_numbers": [
