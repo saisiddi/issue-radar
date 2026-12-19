@@ -225,7 +225,7 @@
       2020,
       2022
     ],
-    "last_seen": "2026-12-19T16:32:59Z"
+    "last_seen": "2026-12-19T17:18:51Z"
   },
   "_meta": {
     "last_digest_sent_at": "2026-12-19T05:37:34Z"
@@ -282,7 +282,7 @@
       4259,
       4264
     ],
-    "last_seen": "2026-12-19T15:20:55Z"
+    "last_seen": "2026-12-19T19:34:17Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
