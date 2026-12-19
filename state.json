@@ -94,7 +94,7 @@
       1955,
       1956
     ],
-    "last_seen": "2026-12-18T17:03:55Z"
+    "last_seen": "2026-12-19T02:55:00Z"
   },
   "OWASP/Nettacker": {
     "alerted_issue_numbers": [
@@ -223,10 +223,10 @@
       2018,
       2020
     ],
-    "last_seen": "2026-12-18T23:02:15Z"
+    "last_seen": "2026-12-19T04:31:26Z"
   },
   "_meta": {
-    "last_digest_sent_at": "2026-12-18T04:37:36Z"
+    "last_digest_sent_at": "2026-12-19T05:37:34Z"
   },
   "intelowlproject/IntelOwl": {
     "alerted_issue_numbers": [
