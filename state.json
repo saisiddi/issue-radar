@@ -98,9 +98,10 @@
       1962,
       1963,
       1967,
-      1980
+      1980,
+      1988
     ],
-    "last_seen": "2026-12-23T20:25:36Z"
+    "last_seen": "2026-12-24T06:42:29Z"
   },
   "OWASP/Nettacker": {
     "alerted_issue_numbers": [
@@ -244,7 +245,7 @@
     "last_seen": "2026-12-23T20:34:21Z"
   },
   "_meta": {
-    "last_digest_sent_at": "2026-12-23T08:30:31Z"
+    "last_digest_sent_at": "2026-12-24T08:29:27Z"
   },
   "intelowlproject/IntelOwl": {
     "alerted_issue_numbers": [
