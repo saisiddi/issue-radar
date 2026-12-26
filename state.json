@@ -256,9 +256,10 @@
       2060,
       2061,
       2062,
-      2063
+      2063,
+      1377
     ],
-    "last_seen": "2026-12-25T20:30:59Z"
+    "last_seen": "2026-12-26T15:07:41Z"
   },
   "_meta": {
     "last_digest_sent_at": "2026-12-26T08:21:35Z"
@@ -330,7 +331,7 @@
       3096,
       4293
     ],
-    "last_seen": "2026-12-26T06:47:31Z"
+    "last_seen": "2026-12-26T11:16:25Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
