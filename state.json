@@ -103,7 +103,7 @@
       1989,
       1992
     ],
-    "last_seen": "2026-12-26T06:43:05Z"
+    "last_seen": "2026-12-27T09:10:37Z"
   },
   "OWASP/Nettacker": {
     "alerted_issue_numbers": [
@@ -258,12 +258,13 @@
       2062,
       2063,
       1377,
-      2065
+      2065,
+      2070
     ],
-    "last_seen": "2026-12-27T02:19:23Z"
+    "last_seen": "2026-12-27T07:52:51Z"
   },
   "_meta": {
-    "last_digest_sent_at": "2026-12-26T08:21:35Z"
+    "last_digest_sent_at": "2026-12-27T09:56:21Z"
   },
   "intelowlproject/IntelOwl": {
     "alerted_issue_numbers": [
@@ -334,7 +335,7 @@
       4298,
       4297
     ],
-    "last_seen": "2026-12-26T21:12:30Z"
+    "last_seen": "2026-12-27T06:59:27Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
