@@ -101,9 +101,10 @@
       1980,
       1988,
       1989,
-      1992
+      1992,
+      1994
     ],
-    "last_seen": "2026-12-27T09:10:37Z"
+    "last_seen": "2026-12-28T17:00:10Z"
   },
   "OWASP/Nettacker": {
     "alerted_issue_numbers": [
@@ -264,9 +265,11 @@
       2072,
       2073,
       2093,
-      2094
+      2094,
+      2095,
+      2096
     ],
-    "last_seen": "2026-12-28T09:06:20Z"
+    "last_seen": "2026-12-28T17:10:00Z"
   },
   "_meta": {
     "last_digest_sent_at": "2026-12-28T09:30:59Z"
@@ -341,7 +344,7 @@
       4297,
       4303
     ],
-    "last_seen": "2026-12-27T17:35:34Z"
+    "last_seen": "2026-12-28T19:53:47Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
