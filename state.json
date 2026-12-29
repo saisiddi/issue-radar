@@ -270,9 +270,10 @@
       2096,
       2098,
       2097,
-      2099
+      2099,
+      2100
     ],
-    "last_seen": "2026-12-29T10:59:01Z"
+    "last_seen": "2026-12-29T18:49:11Z"
   },
   "_meta": {
     "last_digest_sent_at": "2026-12-29T12:07:14Z"
@@ -359,7 +360,7 @@
       451,
       117
     ],
-    "last_seen": "2026-12-23T08:46:01Z"
+    "last_seen": "2026-12-29T15:54:58Z"
   },
   "openwisp/openwisp-firmware-upgrader": {
     "alerted_issue_numbers": [
