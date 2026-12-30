@@ -281,7 +281,7 @@
     "last_seen": "2026-12-30T08:09:31Z"
   },
   "_meta": {
-    "last_digest_sent_at": "2026-12-29T12:07:14Z"
+    "last_digest_sent_at": "2026-12-30T16:27:07Z"
   },
   "intelowlproject/IntelOwl": {
     "alerted_issue_numbers": [
@@ -351,9 +351,11 @@
       4293,
       4298,
       4297,
-      4303
+      4303,
+      4308,
+      4310
     ],
-    "last_seen": "2026-12-30T04:25:39Z"
+    "last_seen": "2026-12-30T16:08:56Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
