@@ -271,9 +271,11 @@
       2098,
       2097,
       2099,
-      2100
+      2100,
+      2105,
+      2106
     ],
-    "last_seen": "2026-12-29T18:49:11Z"
+    "last_seen": "2026-12-29T22:43:24Z"
   },
   "_meta": {
     "last_digest_sent_at": "2026-12-29T12:07:14Z"
@@ -348,7 +350,7 @@
       4297,
       4303
     ],
-    "last_seen": "2026-12-29T11:30:51Z"
+    "last_seen": "2026-12-29T21:26:59Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
