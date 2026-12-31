@@ -280,10 +280,10 @@
       2110,
       2111
     ],
-    "last_seen": "2026-12-31T06:02:36Z"
+    "last_seen": "2026-12-31T12:01:50Z"
   },
   "_meta": {
-    "last_digest_sent_at": "2026-12-30T16:27:07Z"
+    "last_digest_sent_at": "2026-12-31T18:04:05Z"
   },
   "intelowlproject/IntelOwl": {
     "alerted_issue_numbers": [
@@ -357,7 +357,7 @@
       4308,
       4310
     ],
-    "last_seen": "2026-12-31T08:54:29Z"
+    "last_seen": "2026-12-31T17:03:46Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
@@ -370,7 +370,7 @@
       117,
       456
     ],
-    "last_seen": "2026-12-31T08:10:45Z"
+    "last_seen": "2026-12-31T17:55:34Z"
   },
   "openwisp/openwisp-firmware-upgrader": {
     "alerted_issue_numbers": [
@@ -393,8 +393,9 @@
       534,
       542,
       543,
-      545
+      545,
+      554
     ],
-    "last_seen": "2026-12-31T03:41:40Z"
+    "last_seen": "2026-12-31T15:55:37Z"
   }
 }
