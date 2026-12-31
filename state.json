@@ -356,7 +356,7 @@
       4308,
       4310
     ],
-    "last_seen": "2026-12-30T19:48:49Z"
+    "last_seen": "2026-12-31T01:05:08Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
@@ -368,7 +368,7 @@
       451,
       117
     ],
-    "last_seen": "2026-12-29T15:54:58Z"
+    "last_seen": "2026-12-31T02:54:07Z"
   },
   "openwisp/openwisp-firmware-upgrader": {
     "alerted_issue_numbers": [
@@ -393,6 +393,6 @@
       543,
       545
     ],
-    "last_seen": "2026-12-30T19:32:04Z"
+    "last_seen": "2026-12-31T01:42:42Z"
   }
 }
