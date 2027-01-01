@@ -280,12 +280,13 @@
       2109,
       2110,
       2111,
-      2112
+      2112,
+      2113
     ],
-    "last_seen": "2027-01-01T14:39:39Z"
+    "last_seen": "2027-01-01T20:44:23Z"
   },
   "_meta": {
-    "last_digest_sent_at": "2026-12-31T18:04:05Z"
+    "last_digest_sent_at": "2027-01-01T21:37:44Z"
   },
   "intelowlproject/IntelOwl": {
     "alerted_issue_numbers": [
@@ -357,9 +358,12 @@
       4297,
       4303,
       4308,
-      4310
+      4310,
+      4325,
+      4328,
+      3908
     ],
-    "last_seen": "2026-12-31T17:03:46Z"
+    "last_seen": "2027-01-01T20:12:14Z"
   },
   "openwisp/netjsonconfig": {
     "alerted_issue_numbers": [
